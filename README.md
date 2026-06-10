@@ -1,3 +1,5 @@
+这个 Fork 用于备份原仓库
+
 # Tidal-Fansub
 - Chinese Fansub for MLP by Team Tidal
 
