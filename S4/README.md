@@ -1,0 +1,3 @@
+字幕来源：[Pudding 资源站](https://mlp.puudding.top/G4/%E5%85%B6%E4%BB%96%E8%B5%84%E6%BA%90/%E3%80%90%E5%AD%97%E5%B9%95%E3%80%91%E4%B8%AD%E8%8B%B1%E6%96%87%E5%A4%96%E6%8C%82%E5%AD%97%E5%B9%95/%E5%A4%96%E6%8C%82%E5%AD%97%E5%B9%95%E3%80%90%E4%B8%AD%E3%80%91%E3%80%90EQCN%20%E6%BD%AE%E6%B1%90%E5%AD%97%E5%B9%95%E7%BB%84%20%E7%BD%91%E7%BB%9C%E3%80%91)
+
+资源站运营者：[Leon555-百度贴吧](https://tieba.baidu.com/home/main?id=tb.1.7b50e8c6.JiJIzapUutrOhCTlJispOA%3Ft%3D1702378355&fr=personpage)
